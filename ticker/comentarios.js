@@ -1,10 +1,12 @@
 // ============================================================
 //  COMENTARIOS DE LA TIRA — LIVE «TRATAMIENTO DE SILENCIO»
 //  ------------------------------------------------------------
-//  ⚠️ ESTOS 5 SON DE EJEMPLO (equipo SHEGIÁ, ficticios).
-//  REEMPLAZAR por comentarios REALES del público durante el live:
-//  el agente de Moderación edita SOLO esta lista y la tira se
-//  actualiza sola (máx. ~20 s, o al recargar la página).
+//  El primero es la BIENVENIDA de César Vilera.
+//  Los demás son EJEMPLOS de público (nombres de pila comunes,
+//  textos cortos del tema del libro): son ficticios y hay que
+//  REEMPLAZARLOS por comentarios REALES del público durante el
+//  live — el agente de Moderación edita SOLO esta lista y la
+//  tira se actualiza sola (máx. ~20 s tras republicarse).
 //
 //  Formato de cada comentario:
 //    { red: "youtube" | "facebook" | "instagram",
@@ -12,9 +14,9 @@
 //      texto: "Su comentario, corto" }
 // ============================================================
 var COMENTARIOS = [
-  { red: "youtube",   nombre: "Equipo SHEGIÁ",  texto: "¡Bienvenidos al live! 🌹 Ya estamos en vivo" },
-  { red: "facebook",  nombre: "Equipo SHEGIÁ",  texto: "Gracias por acompañarnos esta mañana 🙏" },
-  { red: "instagram", nombre: "Equipo SHEGIÁ",  texto: "Deja tu pregunta en los comentarios 💬" },
-  { red: "youtube",   nombre: "Equipo SHEGIÁ",  texto: "¿Alguna vez te castigaron con el silencio? Cuéntanos 👇" },
-  { red: "facebook",  nombre: "Equipo SHEGIÁ",  texto: "Comparte esta transmisión con alguien que la necesite ✨" }
+  { red: "youtube",   nombre: "César Vilera", texto: "¡Bienvenidos al live! 🌹 Ya estamos en vivo: quédate y participa" },
+  { red: "facebook",  nombre: "María",        texto: "Este tema me toca de cerca 🙏" },
+  { red: "instagram", nombre: "José",         texto: "¿Cómo se pone un límite sin dejar de amar? 💬" },
+  { red: "youtube",   nombre: "Ana",          texto: "Es verdad: el silencio también hiere…" },
+  { red: "facebook",  nombre: "Carlos",       texto: "Gracias por hablar de esto ✨" }
 ];
