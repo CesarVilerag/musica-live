@@ -14,6 +14,7 @@
 //      texto: "Su comentario, corto" }
 // ============================================================
 var COMENTARIOS = [
+  { red: "youtube",   nombre: "César Vilera", texto: "Mil disculpas 🙏 Por inconvenientes técnicos no pudimos conectarnos a través de TikTok, Facebook y YouTube como estaba planeado. Gracias por su paciencia 💛" },
   { red: "youtube",   nombre: "César Vilera", texto: "¡Bienvenidos al live! 🌹 Ya estamos en vivo: quédate y participa" },
   { red: "facebook",  nombre: "María",        texto: "Este tema me toca de cerca 🙏" },
   { red: "instagram", nombre: "José",         texto: "¿Cómo se pone un límite sin dejar de amar? 💬" },
