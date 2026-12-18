@@ -59,12 +59,23 @@
     padding: 16px 20px 13px; display: flex; flex-direction: column; overflow: hidden;
   }
   .cab { display: flex; align-items: center; gap: 13px; margin-bottom: 10px; }
-  .avatar {
-    width: 48px; height: 48px; border-radius: 50%; flex: 0 0 auto;
+  .avatar { position: relative; width: 60px; height: 60px; flex: 0 0 auto; }
+  .avatar .medallon {
+    width: 60px; height: 60px; border-radius: 50%;
     background: radial-gradient(circle at 35% 30%, #a52333, #701222 72%);
     border: 2px solid #c9a227; color: #f3d27a;
     display: flex; align-items: center; justify-content: center;
-    font-family: Georgia, serif; font-size: 19px; font-weight: 700;
+    box-shadow: 0 2px 6px rgba(112,18,34,.30), inset 0 0 0 3px rgba(201,162,39,.22);
+  }
+  .avatar .medallon svg { width: 36px; height: 36px; display: block; }
+  .avatar .placa {
+    position: absolute; right: -5px; bottom: -4px;
+    min-width: 24px; height: 19px; padding: 0 5px; border-radius: 10px;
+    background: linear-gradient(180deg, #f7e7bd, #ecd28a);
+    border: 1.5px solid #701222; color: #701222;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 10.5px; font-weight: 700; letter-spacing: .4px;
+    box-shadow: 0 1px 3px rgba(112,18,34,.35);
   }
   .nombre { font-family: Georgia, serif; font-size: 23px; color: #701222; font-weight: 700; line-height: 1.1; }
   .rol { font-size: 13.5px; color: #8a6d3b; letter-spacing: .8px; text-transform: uppercase; margin-top: 2px; }
@@ -112,31 +123,65 @@
   var RESPALDO = {
     "actualizado": "",
     "agentes": [
-      { "id": "moose", "nombre": "Moose", "rol": "Director", "iniciales": "M", "estado": "En escena",
+      { "id": "moose", "nombre": "Moose", "rol": "Director", "iniciales": "M", "figura": "claqueta", "estado": "En escena",
         "piensa": "Coordinando el cierre de la noche: este panel y los clips de presentación de la serie.",
         "sugiere": "Aprobar la muestra corregida de Andrés y lanzar los doce clips restantes.",
         "dice": "Equipo: la escena COMICS SERIE quedó completa y verificada en programa." },
-      { "id": "tecnico-obs", "nombre": "Técnico OBS", "rol": "Ingeniero de transmisión", "iniciales": "TO", "estado": "En escena",
+      { "id": "tecnico-obs", "nombre": "Técnico OBS", "rol": "Ingeniero de transmisión", "iniciales": "TO", "figura": "consola", "estado": "En escena",
         "piensa": "Vigilando el motor de medios de la sesión: las fuentes remotas respondieron bien esta noche.",
         "sugiere": "Cerrar y reabrir OBS al terminar, para despejar la sesión antes del próximo live.",
         "dice": "Todos los archivos 16:9 quedaron ajustados a pantalla, confirmados con captura real." },
-      { "id": "guionista", "nombre": "Guionista", "rol": "Guión y textos", "iniciales": "G", "estado": "En escena",
+      { "id": "guionista", "nombre": "Guionista", "rol": "Guión y textos", "iniciales": "G", "figura": "pluma", "estado": "En escena",
         "piensa": "Revisando los textos de presentación de los trece personajes, literales y en su orden.",
         "sugiere": "Que cada personaje se presente en primera persona, con su historia, como aprobó César.",
         "dice": "La dinámica de presentación quedó aprobada: César presenta, saluda y el personaje responde." },
-      { "id": "community", "nombre": "Community Manager", "rol": "Redes y audiencia", "iniciales": "CM", "estado": "En escena",
+      { "id": "community", "nombre": "Community Manager", "rol": "Redes y audiencia", "iniciales": "CM", "figura": "chat", "estado": "En escena",
         "piensa": "Preparando el texto del reel de bloopers para publicarlo mañana en la mañana.",
         "sugiere": "Presentarlo como «lo que no viste del live»: calienta la audiencia para el lanzamiento de enero.",
         "dice": "El reel de bloopers está listo y verificado, esperando el sí de César para salir." }
     ]
   };
 
+  // Figuras de los agentes: medallón con el símbolo de su rol, trazado en SVG
+  // (línea dorada sobre vino). La clave viene del campo "figura" de agentes.json.
+  var TRAZO = 'fill="none" stroke="#f3d27a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"';
+  var FIGURAS = {
+    // Director — claqueta de cine
+    claqueta: '<svg viewBox="0 0 48 48" aria-hidden="true"><g ' + TRAZO + '>'
+      + '<path d="M8 20 L10.5 9.5 L42 13 L40.5 21 Z"/>'
+      + '<path d="M17.5 10.6 L15.8 19.4"/><path d="M26.5 11.7 L24.8 20.2"/><path d="M35.5 12.8 L33.8 21"/>'
+      + '<rect x="8" y="21" width="32.5" height="18" rx="2.5"/>'
+      + '<path d="M14 28.5 H34.5"/><path d="M14 34 H27"/></g></svg>',
+    // Técnico OBS — consola con faders
+    consola: '<svg viewBox="0 0 48 48" aria-hidden="true"><g ' + TRAZO + '>'
+      + '<rect x="8" y="8" width="32" height="32" rx="4.5"/>'
+      + '<path d="M17 14 V34"/><path d="M24 14 V34"/><path d="M31 14 V34"/></g>'
+      + '<g fill="#f3d27a"><rect x="13.6" y="18" width="6.8" height="4.6" rx="1.6"/>'
+      + '<rect x="20.6" y="26" width="6.8" height="4.6" rx="1.6"/>'
+      + '<rect x="27.6" y="15.5" width="6.8" height="4.6" rx="1.6"/></g></svg>',
+    // Guionista — pluma de escribir
+    pluma: '<svg viewBox="0 0 48 48" aria-hidden="true"><g ' + TRAZO + '>'
+      + '<path d="M38.5 7.5 C27.5 9.5 18 18.5 14.8 31.2 L11 40.5 L14.5 39.8 C28.5 37 37.5 24 38.5 7.5 Z"/>'
+      + '<path d="M11 40.5 C17.5 29.5 26 19 36 10.5"/></g></svg>',
+    // Community Manager — bocadillo de conversación
+    chat: '<svg viewBox="0 0 48 48" aria-hidden="true"><g ' + TRAZO + '>'
+      + '<path d="M10 9.5 H38 A4.5 4.5 0 0 1 42.5 14 V29 A4.5 4.5 0 0 1 38 33.5 H21 L11.5 42 V14 A4.5 4.5 0 0 1 10 9.5 Z"/></g>'
+      + '<g fill="#f3d27a"><circle cx="17.5" cy="21.5" r="2.3"/><circle cx="26" cy="21.5" r="2.3"/><circle cx="34.5" cy="21.5" r="2.3"/></g></svg>'
+  };
+
+  function figuraDe(a) {
+    var svg = FIGURAS[a.figura] || '';
+    var interior = svg || '<span style="font-family:Georgia,serif;font-size:21px;font-weight:700;">' + a.iniciales + '</span>';
+    return '<div class="avatar"><div class="medallon">' + interior + '</div>'
+      + (svg ? '<div class="placa">' + a.iniciales + '</div>' : '') + '</div>';
+  }
+
   function pintar(datos) {
     var rejilla = document.getElementById('rejilla');
     var html = '';
     (datos.agentes || []).slice(0, 4).forEach(function (a) {
       html += '<div class="tarjeta">'
-        + '<div class="cab"><div class="avatar">' + a.iniciales + '</div>'
+        + '<div class="cab">' + figuraDe(a)
         + '<div><div class="nombre">' + a.nombre + '</div><div class="rol">' + a.rol + '</div></div>'
         + '<div class="estado"><span class="dot"></span>' + (a.estado || 'Activo') + '</div></div>'
         + '<div class="linea"><div class="etiq"><span class="ico">💭</span>PIENSA</div><div class="txt">' + a.piensa + '</div></div>'

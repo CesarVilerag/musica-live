@@ -25,6 +25,7 @@ colección «promocion».
       "nombre": "Moose",
       "rol": "Director",
       "iniciales": "M",
+      "figura": "claqueta",
       "estado": "En escena",
       "piensa": "En qué está trabajando ahora (1 línea).",
       "sugiere": "Su propuesta del momento (1 línea).",
@@ -33,6 +34,28 @@ colección «promocion».
   ]
 }
 ```
+
+## La figura de cada agente
+
+Cada tarjeta muestra un **medallón** (círculo vino con aro dorado) con el
+símbolo del rol del agente, trazado en SVG dentro de `panel.html`, y una
+plaquita dorada con sus `iniciales`. La figura es **del agente, no de la
+tarjeta**: se declara en su propio registro de `agentes.json` con el campo
+`figura`, y lo acompaña siempre.
+
+Valores de `figura` definidos en el panel:
+
+| Valor | Símbolo | Agente de la muestra |
+|---|---|---|
+| `claqueta` | Claqueta de cine | Moose · Director |
+| `consola` | Consola con faders | Técnico OBS |
+| `pluma` | Pluma de escribir | Guionista |
+| `chat` | Bocadillo de conversación | Community Manager |
+
+Para un agente nuevo: elige el valor que corresponda a su rol; si su rol
+aún no tiene símbolo, se añade una entrada al mapa `FIGURAS` de
+`panel.html` (SVG de línea dorada, viewBox 48×48). Sin `figura` válida, el
+medallón muestra solo las iniciales.
 
 Reglas prácticas:
 
