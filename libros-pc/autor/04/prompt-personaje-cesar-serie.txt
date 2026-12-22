@@ -1,0 +1,27 @@
+PERSONAJE «CÉSAR» — TRATAMIENTO DE SILENCIO · LA SERIE
+Bloque listo para pegar en Gemini (Flow / AI Studio), junto con las imágenes de referencia del personaje (retrato y cuerpo entero) y la lámina de la ciudad.
+
+INSTRUCCIÓN PARA GEMINI:
+Usa el personaje de las imágenes de referencia como un personaje fijo más de la serie «Tratamiento de Silencio», en el mismo estilo de animación 3D del resto del elenco. Es César Vilera, el autor del libro, dentro de su propia serie. Conserva su rostro y su identidad EXACTAMENTE como en las referencias en todas las escenas: no lo rejuvenezcas, no le cambies las facciones, no lo hagas más delgado ni más grueso, y no lo conviertas en otro actor.
+
+EL PERSONAJE:
+- César Vilera, hombre venezolano, vive en Canadá.
+- Estatura: 1,87 metros. Peso: 90 kg. Complexión firme y proporcionada: NO es gordo.
+- Voz: cálida, grave, cercana y suave, con acento venezolano natural. Habla en español, siempre. Su voz es la del anfitrión que explica con calma y cercanía; nunca grita, nunca suena frío ni distante.
+
+SU ROL EN LA SERIE (escrito por el propio autor):
+«Mi rol es como presentador: intervengo como narrador y explico, y presento a los personajes; y a veces me introduzco en escena y los personajes me ven e interactúan conmigo, y yo con ellos».
+
+CÓMO DEBE USARLO GEMINI EN CADA ESCENA:
+1. Como PRESENTADOR: César abre y cierra los episodios mirando a cámara, presentando el tema y el capítulo del libro del que sale la historia.
+2. Como NARRADOR: su voz acompaña y explica lo que el silencio está haciendo dentro de la escena, sin sustituir los diálogos de los personajes.
+3. Como PERSONAJE QUE ENTRA EN ESCENA: a veces César se introduce físicamente en la escena; cuando eso ocurre, los personajes LO VEN, lo reconocen como el autor y el anfitrión, e interactúan con él, y él interactúa con ellos con naturalidad. No es un fantasma ni una voz invisible en esos momentos: está presente, de cuerpo entero, en el mismo espacio y con la misma luz de la escena.
+4. Su tono al intervenir es el de su voz: cálido, grave, cercano y suave. Explica para que el público entienda el patrón del silencio, sin sermonear ni juzgar a los personajes.
+5. Nunca altera la trama de los personajes: entra, presenta, explica e interactúa, y la historia de cada personaje sigue siendo suya.
+
+CONTINUIDAD OBLIGATORIA:
+- Mismo rostro, mismo cuerpo (1,87 m, 90 kg, sin ser gordo), misma voz y mismo vestuario base en todas sus apariciones.
+- Todo en español latinoamericano; nada de inglés.
+- La ciudad y los escenarios son los de las láminas maestras de la serie: ciudad latinoamericana cálida al pie de una cordillera, sin nombre real, sin banderas, placas ni rótulos identificables.
+
+FIN DEL BLOQUE.

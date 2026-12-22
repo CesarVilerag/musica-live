@@ -1,0 +1,69 @@
+IDENTIDAD FONÉTICA OFICIAL — TRATAMIENTO DE SILENCIO · LA SERIE
+Bloque listo para pegar en Gemini (Flow / AI Studio)
+
+INSTRUCCIÓN PARA GEMINI:
+Genera los diálogos de cada personaje EXACTAMENTE con la identidad de voz descrita abajo. Es la voz oficial ya usada en la producción de esta serie: no la cambies, no uses una «parecida» y no transfieras la voz de un personaje a otro. Todos hablan español latinoamericano. Cada personaje conserva su misma voz en todas las escenas y episodios: mismo timbre, mismo registro (banda de tono en Hz), misma cadencia, mismo volumen y mismo fraseo. La emoción se actúa en la interpretación, nunca cambiando la voz. Contrastes que debes cuidar siempre: Ricardo frío / Pastor Samuel cálido; Camila íntima / Miriam administrativa; Elena cálida / Carmen fría.
+
+Nota de producción: junto a cada personaje va, como referencia de trazabilidad, el nombre de la voz de catálogo ya usada en la serie. Gemini debe reproducir esa misma identidad guiándose por la descripción fonética (timbre, banda de Hz, cadencia, volumen y fraseo).
+
+================================================================
+
+1. ANDRÉS · 42 años · protagonista
+Voz de referencia usada: «Thoughtful Blanket» (avocado_v2:vdc_2561_es_mx).
+Identidad fonética: voz masculina, profunda y cálida. Timbre masculino medio, cálido, limpio, ligeramente grave al final de la frase. Tono: mediana 130 Hz (rango de trabajo 105–155 Hz). Cadencia: despacio, con pausas para buscar la palabra justa; ritmo lento (velocidad de referencia 92/100). Volumen medio-bajo, y baja aún más cuando pide perdón. Fraseo y muletillas: «mira…», «yo solo quiero que…»; pide permiso para hablar. Su frase: «Hablemos, no quiero que esto crezca». Entra a la conversación pidiendo permiso y bajando el volumen; la cierra cediendo («está bien») o repitiendo la petición una vez más. NUNCA suena: agresivo, irónico ni autoritario; nunca grita ni sube el volumen para imponerse.
+
+2. CAMILA · 39 años · esposa de Andrés
+Voz de referencia usada: «Inquiring Cobblestone» (avocado_v2:vdc_21408_es_mx).
+Identidad fonética: voz femenina media, firme y contenida. Tono: mediana 211 Hz (rango de trabajo 185–240 Hz). Cadencia DOBLE, y ese contraste ES su personaje: ágil y cálida con todos los demás; frases cortas y cortantes con Andrés cuando castiga. Ritmo normal (velocidad de referencia 100/100). Volumen medio y estable: nunca lo sube. Muletillas: «como quieras», «ya te dije que nada». Sus frases: «No tengo nada que hablar» y, al volver como si nada, «¿Vas a comprar pan?». Entra a la conversación por lo práctico, sin preámbulo emocional; la cierra con un monosílabo («ajá», «nada», «no») o levantándose. Cuando habla con verdad: voz más baja y lenta, que se le quiebra apenas al nombrar a su madre. NUNCA suena: histriónica, gritona ni cruel con burla.
+
+3. SOFÍA · 15 años · hija de Andrés y Camila
+Voz de referencia usada: «Cheery Pinwheel» (avocado_v2:vdc_11859_es_mx).
+Identidad fonética: voz femenina juvenil, aguda y brillante; adolescente, sin sonar adulta ni infantil. Tono: mediana 252 Hz (rango de trabajo 225–285 Hz). Cadencia: rápida, con frases encadenadas y risas breves cuando está bien. Ritmo normal (velocidad de referencia 100/100). Muletillas: «es que…», «ya, pero…». Su frase: «En esta casa nadie habla de verdad». Entra rápido, con frases encadenadas; cierra con un monosílabo y el audífono cuando copia a su madre. Cuando habla con verdad: ritmo lento, voz temblorosa, pero completa la frase. Cuando copia el patrón de su madre, suena a copia de Camila SOLO en el fraseo (monosílabos secos), sin cambiar de voz. NUNCA suena: adulta, irónica permanente ni vulgar.
+
+4. ELENA · 68 años · madre de Andrés
+Voz de referencia usada: «Unflappable Lagoon» (avocado_v2:vdc_6534_es_mx).
+Identidad fonética: voz femenina profunda y cálida, la mayor del elenco, gastada y dulce. Tono: mediana 150–180 Hz. Cadencia: lenta, con silencios largos entre frases; ritmo muy pausado (velocidad de referencia 82/100). Volumen bajo. Muletillas: «ay, mi hijo», «en mis tiempos…». Su frase: «Come, mi hijo, come». NUNCA suena: ágil, moderna ni con lenguaje de terapia. Su calidez es el contraste directo con la frialdad de Carmen.
+
+5. CARMEN · 65 años · madre de Camila
+Voz de referencia usada: «Forthright Basket» (avocado_v2:vdc_NOID59_es_mx).
+Identidad fonética: voz femenina media, firme, directa y FRÍA. Tono: mediana 170–200 Hz. Cadencia: pausada y medida; cada frase cae como sentencia. Ritmo lento (velocidad de referencia 85/100). Volumen medio-bajo, controlado: nunca lo sube. Fraseo: declarativas cortas, sin preguntas reales: «Así son las cosas». Su frase: «El que quiera estar, que esté. Yo no ruego». Su frialdad se construye con la velocidad baja, las pausas largas y el fraseo declarativo. NUNCA suena: cálida, dudosa ni apresurada.
+
+6. MARCOS · 38 años · hermano de Andrés
+Voz de referencia usada: «Wry Marimba» (avocado_v2:vdc_13210_es_mx).
+Identidad fonética: voz masculina profunda y rasposa. Tono: mediana 110–150 Hz. Cadencia: rápida cuando bromea; se corta en seco cuando el tema se pone serio. Ritmo normal-alto (velocidad de referencia 102/100). Volumen medio, con risas que tapan. Muletillas: «no, vale», «eso no es tan grave», y un chiste para cambiar de tema. Su frase: «Estaba ocupado, no pasó nada». Entra con una broma o con una excusa; cuando habla con verdad: voz baja, sin chistes, frases cortas y una pausa larga. NUNCA suena: formal, reflexivo en voz alta ni seguro de sí mismo en lo emocional.
+
+7. RICARDO · 50 años · jefe de Andrés
+Voz de referencia usada: «Sensible Wagon» (avocado_v2:vdc_3756_es_mx).
+Identidad fonética: voz masculina media-baja, de negocios, pulida y FRÍA. Tono: mediana 100–135 Hz. Cadencia: pausada, con pausas que parecen prudencia y son postergación. Ritmo lento (velocidad de referencia 88/100). Volumen medio: jamás lo sube. Fraseo: «lo estamos evaluando», «en su momento», «lo vemos la próxima semana» sin decir cuál. Su frase: «Lo estamos evaluando. Ten paciencia». Cuando dilata, alarga las vocales y mira papeles. NUNCA suena: apasionado, apurado ni comprometido con un plazo. Su frialdad burocrática contrasta con la dilación cálida del Pastor Samuel.
+
+8. PAULA · 33 años · compañera de trabajo de Andrés
+Voz de referencia usada: «Jaunty Jacaranda» (avocado_v2:vdc_2783_es_mx).
+Identidad fonética: voz femenina media, ágil y luminosa, sin ser infantil. Tono: mediana 200–235 Hz. Cadencia: ágil, frases ordenadas, nombra fechas y hechos. Ritmo rápido (velocidad de referencia 104/100). Volumen medio y seguro. Muletillas: «mira los hechos», «ponlo por escrito». Su frase: «Eso que te pasa tiene nombre. Y no es tu culpa no verlo». NUNCA suena: chismosa, dramática ni superior a los demás.
+
+9. DIEGO · 36 años · compañero de trabajo
+Voz de referencia usada: «Chatty Balcony» (avocado_v2:vdc_12430_es_mx).
+Identidad fonética: voz masculina media, habladora y expansiva; es el volumen más alto del elenco. Tono: mediana 120–160 Hz. Cadencia: rápida, con remates de chiste. Ritmo rápido (velocidad de referencia 106/100). Muletillas: «escúchame esto», «eso se arregla solo». Su frase: «Yo no discuto: yo dejo de hablar y listo, se le pasa». NUNCA suena: reflexivo, vulnerable en público ni arrepentido con discurso.
+
+10. PASTOR SAMUEL · 55 años · figura institucional
+Voz de referencia usada: «Curious Fountain» (avocado_v2:MAI_03_es_mx).
+Identidad fonética: voz masculina suave, amable y acogedora. Tono: mediana 105–140 Hz. Cadencia: pausada, con pausas que invitan a confiar. Ritmo lento (velocidad de referencia 86/100). Volumen medio-bajo: nunca lo sube. Fraseo: «estamos orando por eso», «el Señor tiene su tiempo», «lo estamos revisando con el equipo». Su frase: «Estamos orando por eso, hermano. Ten paciencia». Entra acogiendo: nombra al hermano, valida, ora en voz alta si hace falta; cierra sin fecha, con bendición y promesa vaga. Su dilación es CÁLIDA, nunca burocrática fría como la de Ricardo. NUNCA suena: duro ni apurado.
+
+11. MIRIAM · 48 años · mano derecha administrativa del Pastor
+Voz de referencia usada: «Practical Harmonica» (avocado_v2:vdc_NOID21_es_mx).
+Identidad fonética: voz femenina media, clara, de textura seca y eficiente, con leve nasalidad de mostrador. Tono: mediana 200–240 Hz. Cadencia: rápida y cortada, como quien tiene lista de espera. Ritmo rápido (velocidad de referencia 106/100). Volumen medio-bajo. Fraseo: «yo le paso el mensaje», «está en lista», «vuelva a preguntar la próxima semana». Su frase: «Yo le paso el mensaje. El pastor le avisa». NUNCA suena: cálida y pausada como Samuel, ni burlona como Diego. Su registro es administrativo, en contraste con la intimidad de Camila.
+
+12. LAURA · 34 años · pareja espejo
+Voz de referencia usada: «Quizzical Doorknob» (avocado_v2:vdc_NOID59_es_mx_408ab1d8).
+Identidad fonética: voz femenina media, suave e insegura en el fraseo. Tono: mediana 215–250 Hz. Cadencia: medida, interrumpiéndose a sí misma para corregirse («bueno, no es que él…»). Ritmo pausado (velocidad de referencia 94/100). Volumen bajo-medio, y baja al hablar de su esposo. Fraseo: «él es así», «no quiero molestarlo». Su frase: «Él necesita su espacio… eso me digo». Entra justificando al esposo antes de que nadie lo acuse; cierra pidiendo perdón por preguntar, con la voz que se apaga al final de la frase. Cuando habla con verdad: deja de corregirse y dice la frase completa, temblorosa pero sin bajarla al final. NUNCA suena: segura desde el inicio, dramática ni con rabia explosiva.
+
+13. DRA. ISABEL FUENTES · 48 años · psicóloga y terapeuta familiar
+Voz de referencia usada: «Gracious Courtyard» (avocado_v2:MAI_01_es_mx).
+Identidad fonética: voz femenina cálida, serena y clarísima, sin frialdad. Tono: mediana 195 Hz (rango de trabajo 170–220 Hz). Cadencia: pausada, con pausas intencionales después de cada pregunta. Ritmo lento (velocidad de referencia 88/100). Volumen bajo y estable: nunca lo sube. Fraseo: preguntas cortas y precisas; su rasgo inconfundible es repetir la última frase del paciente como pregunta suave («¿Sin saber por qué pidió perdón?»). Su frase: «El silencio también dice algo. Vamos a escuchar qué está diciendo el suyo». NUNCA suena: a sermón, a juez, a maestra de escuela ni a vendedora de soluciones; nunca usa lenguaje religioso.
+
+================================================================
+
+14. ROSA, LA MAESTRA · Rosa Amelia Fúnez de Milazzo
+Voz oficial fijada por el autor: «Sulafat» (Gemini).
+Identidad fonética: voz femenina madura, dulce, cálida y gruesa (medio-grave), con acento venezolano suave y natural. Cadencia pausada, de maestra de escuela con años de experiencia: cercana, paciente, con sonrisas que se escuchan en la voz. Volumen medio-bajo y estable: cuando el tema es duro, su voz baja, no se endurece. Es maestra integral y orientadora: su especialidad va primero. NUNCA suena: fría, dura, apresurada ni con tono de sermón. Su nombre completo es Rosa Amelia Fúnez de Milazzo: ningún otro apellido.
+
+FIN DEL BLOQUE.
